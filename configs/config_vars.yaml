@@ -1,0 +1,7 @@
+worker-threads: 4
+worker-fs-threads: 2
+logger-level: info
+is-testing: false
+server-port: 8080
+pg-connection: postgresql://testsuite:testsuite@localhost:15433/myservice_db_1
+static-dir: /home/user/myservice/static

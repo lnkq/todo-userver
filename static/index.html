@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Night Notes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&family=JetBrains+Mono:wght@400;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="/assets/app.css" />
+</head>
+<body>
+  <div class="orb orb--one"></div>
+  <div class="orb orb--two"></div>
+
+  <main class="app">
+    <section class="panel composer-panel">
+      <form id="todo-form" class="composer" autocomplete="off">
+        <label class="label" for="todo-input">New note</label>
+        <div class="composer__row">
+          <input
+            id="todo-input"
+            name="content"
+            type="text"
+            placeholder="Type something..."
+            maxlength="280"
+            required
+          />
+          <button type="submit" class="btn">Add</button>
+        </div>
+        <div class="meta">
+          <span id="status" class="status">Ready</span>
+          <span class="count"><span id="count">0</span> notes</span>
+        </div>
+      </form>
+    </section>
+
+    <section class="panel list-panel">
+      <div class="list-header">
+        <h2>Notes</h2>
+        <button id="refresh" class="ghost" type="button">Refresh</button>
+      </div>
+      <ul id="todo-list" class="todo-list"></ul>
+    </section>
+  </main>
+
+  <template id="todo-item">
+    <li class="todo">
+      <div class="todo__content"></div>
+      <div class="todo__footer">
+        <span class="todo__time"></span>
+        <button class="todo__delete" type="button">Delete</button>
+      </div>
+    </li>
+  </template>
+
+  <script type="module" src="/assets/app.js"></script>
+</body>
+</html>

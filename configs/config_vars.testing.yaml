@@ -1,0 +1,7 @@
+worker-threads: 2
+worker-fs-threads: 2
+logger-level: debug
+is-testing: true
+server-port: 8080
+pg-connection: postgresql://testsuite:testsuite@host.docker.internal:15433/myservice_db_1
+static-dir: /home/user/myservice/static
